@@ -1,0 +1,96 @@
+/* General styling for the body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* The main container for the app */
+.container {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    width: 400px;
+    text-align: center;
+}
+
+h1 {
+    color: #333;
+}
+
+/* Area with the input field and button */
+.input-area {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+/* The text input field */
+#task-input {
+    width: 75%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+/* The "Add" button */
+#add-task-btn {
+    width: 20%;
+    padding: 10px;
+    border: none;
+    background-color: #5cb85c;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer; /* Makes the mouse a pointer on hover */
+}
+
+#add-task-btn:hover {
+    background-color: #4cae4c;
+}
+
+/* The list that holds all the tasks */
+#task-list {
+    list-style-type: none; /* Removes the default bullet points */
+    padding: 0;
+    margin: 0;
+}
+
+/* Each individual task item in the list */
+.task-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    text-align: left;
+}
+
+/* The text of the task */
+.task-item span {
+    cursor: pointer; /* Pointer to show it's clickable */
+}
+
+/* Style for completed tasks (line-through) */
+.task-item.completed span {
+    text-decoration: line-through;
+    color: #aaa;
+}
+
+/* The delete button for each task */
+.task-item button {
+    background-color: #d9534f;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.task-item button:hover {
+    background-color: #c9302c;
+}
